@@ -1,0 +1,108 @@
+{
+  "labels": {
+    "bottleneckType": "Your #1 Invisible Wall",
+    "capabilityProfile": "Your Solution",
+    "basedOnAnswers": "Based on your answers, {name}:",
+    "ctaHeading": "Ready to break through, {name}?",
+    "ctaSubheading": "Here's the solution designed for your exact situation",
+    "emailPlaceholder": "Enter your email",
+    "getLearningPathButton": "Get Started",
+    "loadingButton": "Loading...",
+    "newsletterLink": "No thanks, just send me updates",
+    "subscribingButton": "Subscribing...",
+    "suspenseFallback": "Analyzing your answers..."
+  },
+
+  "pathResults": {
+    "A": {
+      "title": "Skill Uncertainty",
+      "subtitle": "YOUR FOUNDATION NEEDS STRENGTH",
+      "description": "You're not lazy or incapable — you just don't trust your fundamentals yet. When your foundation is shaky, every project feels risky and every client conversation triggers doubt. Confidence doesn't come from motivation — it comes from clear structure and repeatable execution.",
+      "tags": ["#Beginners", "#SkillBuilding", "#Confidence", "#Learning"],
+      "insights": [
+        "Every project feels like you're figuring it out from scratch",
+        "Client conversations trigger doubt and imposter syndrome",
+        "You consume content but don't know how to apply it",
+        "Random tutorials aren't building real momentum"
+      ]
+    },
+    "B": {
+      "title": "No Foundation",
+      "subtitle": "YOUR IDEA NEEDS A TANGIBLE BRAND",
+      "description": "You have an idea with real potential — but no way to make it tangible. Without a clear brand, positioning, and visual identity, you can't communicate what you're building. Every pitch, every conversation, every landing page feels like starting from zero.",
+      "tags": ["#Founders", "#Branding", "#Startups", "#Identity"],
+      "insights": [
+        "Your idea is strong but your presentation doesn't match",
+        "Pitches feel harder than they should be",
+        "You look early-stage when you're ready to play bigger",
+        "The perception gap is costing you opportunities"
+      ]
+    },
+    "C": {
+      "title": "Asset Fragmentation",
+      "subtitle": "YOUR WORKFLOW IS LEAKING TIME",
+      "description": "You're juggling stock image sites, icon libraries, Figma community files, and generic AI tools. Every project means searching five different platforms, and half of what you find doesn't even fit. This is unbillable time that adds up fast.",
+      "tags": ["#Designers", "#Productivity", "#Assets", "#AI"],
+      "insights": [
+        "Every project means hunting across multiple platforms",
+        "Generic AI outputs require endless tweaking",
+        "Visual consistency is a constant struggle",
+        "You're spending unbillable hours on asset hunting"
+      ]
+    }
+  },
+
+  "personalizedInsights": {
+    "A": {
+      "Q1A": {
+        "starting": "At $0-1k/mo, building confidence in your fundamentals is the fastest path to consistent income.",
+        "traction": "With some traction, structured learning will help you level up and charge premium rates.",
+        "growing": "At your level, filling skill gaps strategically will unlock your next revenue tier."
+      },
+      "Q2A": {
+        "confidence": "Skill uncertainty is fixable — you need clear structure, not more random tutorials.",
+        "focus": "Without a clear learning path, effort gets scattered and progress feels invisible.",
+        "overwhelmed": "Information chaos is your enemy — you need a curated, step-by-step curriculum."
+      },
+      "Q3A": {
+        "scattered": "Jumping between tutorials builds shallow knowledge — you need depth and sequence.",
+        "consume": "Consumption without application is the trap — you need hands-on projects with feedback.",
+        "doubt": "Second-guessing comes from shaky fundamentals — confidence comes from proven systems."
+      }
+    },
+    "B": {
+      "Q1B": {
+        "idea": "At the idea stage, a strong brand foundation will make everything else easier.",
+        "mvp": "Your product exists — now your brand needs to match its potential.",
+        "fundraising": "Investors judge books by covers — premium brand presence is a business lever."
+      },
+      "Q2B": {
+        "start": "Starting from scratch means you can build it right the first time.",
+        "mismatch": "The perception gap between your product and brand is costing you daily.",
+        "premium": "Premium presence isn't vanity — it's what separates funded founders from ignored ones."
+      },
+      "Q3B": {
+        "identity": "A complete brand identity creates the foundation for everything else.",
+        "website": "A high-converting website turns your brand into a revenue engine.",
+        "full": "The full package approach ensures everything works together strategically."
+      }
+    },
+    "C": {
+      "Q1C": {
+        "hunting": "Asset hunting is unbillable time that adds up to hours every week.",
+        "ai_tools": "Generic AI tools weren't built for web design — you're fighting the wrong battle.",
+        "consistency": "Visual consistency shouldn't require manual effort on every project."
+      },
+      "Q2C": {
+        "searching": "Platform hopping is a workflow killer — one source solves this instantly.",
+        "tweaking": "Prompt engineering for generic AI is a time sink with diminishing returns.",
+        "redoing": "Re-doing assets means your tools aren't designed for your actual workflow."
+      },
+      "Q3C": {
+        "one_place": "One unified asset source eliminates the search-and-stitch workflow.",
+        "web_ai": "AI built specifically for web design produces usable outputs, not art projects.",
+        "faster": "Speed from idea to production-ready is the ultimate competitive advantage."
+      }
+    }
+  }
+}

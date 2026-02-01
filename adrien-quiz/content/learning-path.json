@@ -1,0 +1,156 @@
+{
+  "loading": {
+    "messages": [
+      "Analyzing your responses...",
+      "Identifying your invisible wall...",
+      "Finding your breakthrough solution...",
+      "Building your personalized path...",
+      "Finalizing your results..."
+    ],
+    "suspenseFallback": "Loading..."
+  },
+
+  "timer": {
+    "label": "Limited availability:",
+    "button": "Get Started"
+  },
+
+  "labels": {
+    "yourFocus": "Your focus",
+    "yourGoal": "Your goal",
+    "newOffer": "The Fix",
+    "whatsIncluded": "What you get:",
+    "whatYoullAchieve": "What you'll achieve:",
+    "basedOnQuizResults": "Based on your assessment:",
+    "yourBottleneck": "Your invisible wall:",
+    "testimonialsHeading": "Success stories",
+    "footer": "Powered by Adrien Ninet"
+  },
+
+  "pricing": {
+    "amount": "$129",
+    "subtitle": "One-time payment. Lifetime access.",
+    "getYourTitle": "Get {offerTitle}",
+    "bonuses": [
+      "Video lessons",
+      "Templates & prompts",
+      "Private community access"
+    ],
+    "notReadyText": "Not ready yet?",
+    "notReadyLink": "Join the free newsletter instead."
+  },
+
+  "finalCta": {
+    "heading": "Ready to break through, {name}?",
+    "subheading": "Stop letting this invisible wall cap your results.",
+    "button": "Get Started Now",
+    "notReadyLink": "Not ready? Join our newsletter for free tips."
+  },
+
+  "paths": {
+    "A": {
+      "focus": "Skill Building",
+      "goal": "Confident Execution",
+      "headline": "The Fix: Logiaweb",
+      "description": "{name}, you need clear structure and repeatable execution — not more random tutorials. Logiaweb is a step-by-step course that teaches you to build premium websites using AI tools and no-code platforms.",
+      "offerTitle": "Logiaweb",
+      "offerDescription": "A structured curriculum that replaces confusion with clarity — so every hour you invest moves you forward, not sideways.",
+      "image": "/logiaweb-logo.png",
+      "ctaUrl": "https://logiaweb.com",
+      "ctaText": "Start learning for $129",
+      "included": [
+        { "title": "Video Lessons", "description": "Step-by-step tutorials from zero to premium websites" },
+        { "title": "Templates & Prompts", "description": "Ready-to-use assets that accelerate your workflow" },
+        { "title": "Private Community", "description": "Connect with designers on the same journey" }
+      ],
+      "achievements": [
+        "Build premium websites with confidence",
+        "Stop second-guessing your work",
+        "Go from scattered learning to structured progress",
+        "Land clients with a strong portfolio"
+      ],
+      "testimonials": [
+        {
+          "quote": "I went from feeling lost to landing my first $2k client in 6 weeks. The structured approach changed everything.",
+          "name": "Alex Chen",
+          "role": "Freelance Web Designer"
+        },
+        {
+          "quote": "Finally, a course that doesn't just teach theory — I actually built things and got results.",
+          "name": "Maria Santos",
+          "role": "Junior Designer"
+        }
+      ]
+    },
+    "B": {
+      "focus": "Brand Foundation",
+      "goal": "Premium Presence",
+      "headline": "The Fix: Klime Studio",
+      "description": "{name}, you need more than a logo — you need a complete brand foundation that makes your vision tangible. Klime Studio is a design partnership for founders who want to build the brands of tomorrow.",
+      "offerTitle": "Klime Studio",
+      "offerDescription": "From idea to fully-formed brand: strategy, identity, product design, website, and distribution guidance. This isn't decoration — it's building a credible, premium, scalable foundation.",
+      "image": "/klime-logo.jpg",
+      "ctaUrl": "https://calendly.com/klime",
+      "ctaText": "Book a 15-minute call",
+      "included": [
+        { "title": "Brand Strategy", "description": "Positioning and messaging that resonates with your audience" },
+        { "title": "Visual Identity", "description": "Logo, colors, typography, and brand system" },
+        { "title": "Website Design", "description": "High-converting site that turns visitors into customers" },
+        { "title": "Product Design", "description": "UI/UX that matches your brand's premium positioning" }
+      ],
+      "achievements": [
+        "A brand that matches your ambition",
+        "Pitch decks that impress investors",
+        "A website that converts visitors",
+        "Visual presence that commands premium pricing"
+      ],
+      "testimonials": [
+        {
+          "quote": "Klime transformed our scrappy MVP into a brand that got us into Y Combinator. The perception shift was immediate.",
+          "name": "James Liu",
+          "role": "Founder, TechStartup"
+        },
+        {
+          "quote": "We went from 'who are you?' to 'we want to invest' after the rebrand. Worth every penny.",
+          "name": "Sarah Kim",
+          "role": "CEO, SaaS Company"
+        }
+      ]
+    },
+    "C": {
+      "focus": "Asset Creation",
+      "goal": "Workflow Efficiency",
+      "headline": "The Fix: Limora",
+      "description": "{name}, you're wasting hours on asset hunting and AI prompt engineering. Limora is an AI-powered asset engine built specifically for web designers. Generate hero backgrounds, icons, illustrations, product photos, and mockups from one single place.",
+      "offerTitle": "Limora",
+      "offerDescription": "No more platform hopping. No more settling for 'close enough.' Just production-ready assets in minutes.",
+      "image": "/limora-logo.png",
+      "ctaUrl": "https://limora.ai",
+      "ctaText": "Start creating for $18/mo",
+      "included": [
+        { "title": "Hero Backgrounds", "description": "Generate on-brand hero images instantly" },
+        { "title": "Icons & Illustrations", "description": "Consistent icon sets that match your design system" },
+        { "title": "Product Photos", "description": "Professional product imagery without photoshoots" },
+        { "title": "Mockups", "description": "Device and environment mockups in your brand style" }
+      ],
+      "achievements": [
+        "Cut asset creation time by 80%",
+        "Stop hunting across multiple platforms",
+        "Get production-ready outputs, not AI art",
+        "Maintain visual consistency effortlessly"
+      ],
+      "testimonials": [
+        {
+          "quote": "I used to spend 2-3 hours per project just finding assets. Now it's 15 minutes. Game changer.",
+          "name": "David Park",
+          "role": "Senior Designer, Agency"
+        },
+        {
+          "quote": "Finally, AI that understands web design. The outputs are actually usable, not just pretty.",
+          "name": "Emma Wilson",
+          "role": "Freelance Designer"
+        }
+      ]
+    }
+  }
+}
